@@ -1,0 +1,71 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Vite / Svelte build outputs
+dist/
+build/
+.svelte-kit/
+.vite/
+*.tsbuildinfo
+
+# Rust & Tauri builds
+target/
+src-tauri/target/
+**/*.rs.bk
+
+# Compiled Installers & Release Packages
+*.deb
+*.rpm
+*.AppImage
+*.apk
+*.aab
+*.dmg
+*.msi
+*.exe
+*.zip
+*.tar.gz
+
+# Android / Gradle outputs
+src-tauri/gen/android/app/build/
+src-tauri/gen/android/.gradle/
+src-tauri/gen/android/build/
+src-tauri/gen/android/local.properties
+src-tauri/gen/android/app/src/main/jniLibs/
+src-tauri/gen/android/app/src/main/assets/
+src-tauri/gen/android/*.iml
+src-tauri/gen/android/.idea/
+
+# Signing keys & secrets (CRITICAL)
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+key.properties
+.env
+.env.*
+!.env.example
+
+# Local SQLite databases & backups
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*backup*.json
+
+# OS and Editor metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Explicitly ensure screenshots are tracked
+!Screenshots/
+!Screenshots/**

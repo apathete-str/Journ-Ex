@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f4f0ea;
+  --bg-surface: #ffffff;
+  --ink: #000000;
+  --accent-add: #86efac;
+  --accent-sub: #fda4af;
+  --accent-highlight: #fef08a;
+  --accent-cyan: #67e8f9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.brutal-card {
+  background-color: var(--bg-surface);
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0px var(--ink);
+  border-radius: 0px;
+}
+
+.brutal-btn {
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0px var(--ink);
+  border-radius: 0px;
+  min-height: 44px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  transition: transform 75ms ease, box-shadow 75ms ease;
+  cursor: pointer;
+}
+
+.brutal-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+
+.brutal-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.brutal-input {
+  border: 2px solid var(--ink);
+  border-radius: 0px;
+  background-color: var(--bg-surface);
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  font-weight: 600;
+  outline: none;
+}
+
+.brutal-input:focus {
+  background-color: var(--accent-highlight);
+}
+
+.tabular-nums {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+  font-variant-numeric: tabular-nums;
+}
